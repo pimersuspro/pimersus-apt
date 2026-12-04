@@ -1,24 +1,24 @@
 Origin: Pimersus
 Label: Pimersus Browser Repository
 Suite: stable
-Version: 4.7.9
+Version: 4.8.1
 Architecture: amd64
 Components: main
 Description: Pimersus Browser packages for Debian
-Date: Mon, 02 Nov 2026 17:42:58 +0000
+Date: Fri, 04 Dec 2026 14:39:35 +0000
 MD5Sum:
- 4ee42971be5732054b663f86ef6aca72              969 Packages
- 762214b0b4ad2ed73a0b44f7c50f0c10              599 Packages.gz
- 746c6b84ce138fb7fc5b2fdd6c40ca39               38 Release
+ e9dd2123a1d53718f05e5ddea8e0f1f7              969 Packages
+ 79b1b249df17fdfd6b7581f0d2a95270              603 Packages.gz
+ 8aa2aee2ad52a86984318c1a79ad0a89               38 Release
 SHA1:
- d06c7d9c2891d1faf2b74b6daeda7bc4fd0cb77f              969 Packages
- d67fbc4ad26d076ec93e4ef7429c563c17df2d3a              599 Packages.gz
- 51afc061b896a749353526b127f9e0ad685d4bb7               38 Release
+ 271974024d84bb2eb072cc78a20a0b000e95b8f6              969 Packages
+ 3e71da89b526f36c4a4e5c93efc800000b2892a9              603 Packages.gz
+ ef90d58c751604d0567ff5a1e29a1fc0ad88d735               38 Release
 SHA256:
- 46595260d7cbfb32cc9b020a5733af7d1d7788ed66218bf3fa31cab2081e4dff              969 Packages
- 3f697c0c5fc8325ea936f04fce10b00e1129e3641b43ba8ed7dd631986e2306c              599 Packages.gz
- 1881314d655c3e33fae943239c5c36efd58e797a329da0fcd2f6e673b08d94f3               38 Release
+ 101b2c73b03905aaa4af49d132e24354aa0b03b2cfd495013d8179dd7d345d0f              969 Packages
+ ed91f3e209992280ef7358e138efe87ceaee13d3f1cdb40cf28727b45eb412f6              603 Packages.gz
+ 72bf446c345a118048c7b666564cdbdcb48f5c52020a66d14a51a57092fb6aae               38 Release
 SHA512:
- b03c01422371417cad7a51487f8c91fb26288f39c3459fa15cf8cdc5b3aefcfab0b0daf8caad1db3cc6aacb6b903d86ea9926d6037bf061f1e6868a0a1d000ca              969 Packages
- 5341cac6bd45c4bf7d12a88317e965de08377a0e6598424dff820449de48ea75c809514760b43f40334ce8259f2bc9684532541217d4106d8d83b04b380dd71f              599 Packages.gz
- 43d56c7feee697ca1874bc9f8b91cba7055a01029d530b800cd079e423cd48e8985a89a92fc8f61aa68a20c653df8ec31f90df74c476f4942943537b91cbc1d2               38 Release
+ dd3d63eeb046f06b56bc189c69e6221ac961ab04cea58effe729f552f6684a31fe077afde1c33fc5cd1fbab635903c6531d1f88b20f15d9f6d2ceefe2d49ecb6              969 Packages
+ a9ac3500b4a1d68b24e6fb7ff677d78c08b3626256987880b59e2276dcaa04c55d6d5cbd067a93b9c1577f85860bd35ed3642b5db36241cc7d464d7617edd7d7              603 Packages.gz
+ 76bc746d27fbcfba5223b542b9d682dfbd44ce7dbb983a9a48682cf18f9b75b58ab3391a31b43864fdd1a65361f83add5f4708d503a2867bcd524bf3276c893c               38 Release
