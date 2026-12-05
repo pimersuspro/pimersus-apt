@@ -1,15 +1,15 @@
 Package: pimersus-browser-dbn13
-Version: 4.8.1
+Version: 4.8.3
 Architecture: i386
 Maintainer: pimersus <pimersuspro@gmail.com>
-Installed-Size: 571
+Installed-Size: 2021
 Depends: libgtk-3-0, libwebkit2gtk-4.1-0, libsoup-3.0-0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, bash, curl, unzip, inotify-tools
 Recommends: gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-alsa
-Filename: ./pimersus-browser-dbn13_4.8.1_i386.deb
-Size: 375100
-MD5sum: 62cf540ef157ffbb17f8ddb7eed3a3c3
-SHA1: 137b6e7a3e08594403f1c536d778dbc626d74385
-SHA256: 1add0a56013a58e094aed7979ae13010e5ecf20a8932678e69cfaa8def4d22f3
+Filename: ./pimersus-browser-dbn13_4.8.3_i386.deb
+Size: 1144008
+MD5sum: 5e9db0efe7761a6cc8cd8916d908f9a7
+SHA1: 8967a13504decb94c662ad2a1c61713d7ab4e796
+SHA256: 6e6af6c9ca51d2fc5f076fec9a94a71f6af5047a937c6017bb577f195a01fdca
 Section: default
 Priority: optional
 Homepage: http://example.com/no-uri-given

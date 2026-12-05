@@ -4,40 +4,40 @@ Hash: SHA512
 Origin: Pimersus
 Label: Pimersus Browser Repository
 Suite: stable
-Version: 4.8.1
+Version: 4.8.3
 Architecture: i386
 Components: main
 Description: Pimersus Browser packages for Debian
-Date: Fri, 04 Dec 2026 16:57:21 +0000
+Date: Sat, 05 Dec 2026 21:53:55 +0000
 MD5Sum:
- 1b51ddc772eeb11e7ec089168fc39a7f              764 Packages
- c736f3209399b1172f6f9ad2383761ff              486 Packages.gz
- de67efdc94e5c95bfa4dee9db5cd6209               38 Release
+ 2a4584ebb483f2db6250543a3242726a              766 Packages
+ 028fef4b2643635573714114ed052b97              488 Packages.gz
+ e15b3c8a6e584e5167737ab6256f01b9               38 Release
 SHA1:
- 98f55682b0ed82e719481c1939719f58dbd12673              764 Packages
- 8404b0ee8bc349a9d56bf440655a2c59c80061d2              486 Packages.gz
- 053d3a1a82358f47d5b56fb0121d00a16bf73f27               38 Release
+ d5f60ac52564b5803e13d9343d47f170b276f07a              766 Packages
+ f068eb99d0997a2861d17732caae3418829a0d6c              488 Packages.gz
+ d133b05f3a19d0d6c7d0bd1a080ebd69f7b1e2b6               38 Release
 SHA256:
- f6c3ba4fc6017e293d323770d5a3dded5d6031894f42037cf1c721a3127158e4              764 Packages
- c15a776204b9424a046675632ee428dad0bf25986c67a2e1b1b3d6dfc6db7edc              486 Packages.gz
- 98f45fb5e7d30082c714e6c5917b5e2a6e9229d792265c77c0fe0e7c993823fd               38 Release
+ 7c895be043871397f3bef571e1c340bcfd47563976697cfa2fb56079e5ba7ffd              766 Packages
+ 4bde73e0b9f15e3bf32f9c7ff01a3e76db8f4c698ee05c219fa9575896331ee0              488 Packages.gz
+ 45461c5b900a80b4511c410be81a95d082f4aee95675a3d920ae52541fde99d2               38 Release
 SHA512:
- 3c3a656e516cc5f44ad8e4e2f06095df044ed82bc146eb56800642817c02d71645101bd98c69c9f82e311b7d6c604b074146819f604a39c400117f2156653116              764 Packages
- 37fbd092627ba100ecf6298a6181768a237d1e37628962316aa0f23655454ff9fec7b7bdcd967d428569947708a99a25acb413c835a1a4328bbc1ad32647f039              486 Packages.gz
- b20532f74726869ee3bc987abdebc62492780b0966783eef3343becb9303f21d6644e246958eed3728e5fa5d4ec8e2698495c9cd6daa3adb995ed6efb190672d               38 Release
+ c7a1b676c622f7d46fbb308397924c477be89a524980d424cf0d502cfce995108d95870e458ce3958046357d08de255373682552c1e34a763981d7f807e15d6b              766 Packages
+ c7c17c3176f84ea1f16d0cfdb61008f630fadf408c73d5337f4d35bbdc7c2551ff265ead99e469a1e001905eebf42f6a96d746435e188f688241cc4129341b24              488 Packages.gz
+ 1ff04b8e46164411112d372146f6bd063e6809923ceeed31d0c1727e4478bf4c54de1ad5d89fd8b04d35f104bd5feb876a38cde9d5e976cba8718e478450fcb4               38 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsS8T8ACgkQ4uH2UsDf
-WyFAqg//dZysR+YUzaJFoR6cnj3QnmCthmHAiSlo7pM+r9+xnT8LmVwGcnzWQzwo
-TuUkqbAgbPdFEJOuxu/cRZOrAE4fXGlkbsH13BdMpJ8cdWHS7ItD3AsJWBabGLn0
-bBbHKdj4mRrZ6Zy+NCLhu72pP8m6jwdRzkblFjPJiGMkWmcd4lnBokjVXqGp1dkO
-hx2qKpGo3MlZSOz0s4VRyS26fQR4vgnUk1b4BUevLJUjFzwXGfR38OmnLJYNRbtb
-gU7N0zanlZcpwLsZB6TyAU9GGnbrTHvGPkI2AT98QBvQv/Om/pIaD2ZkjRNcEzs3
-BKlHvk2VDp5ko1HF/UzODKf6cAsBN5V1zuRX/mG4LZMrJSY5mSvGLa+6kEtoDxb9
-D2jL2kcTrGH6KSTPwkvP+5ZfEzBHOmSbY8nODfdziNGAF1ux7/GoBLYG/0wQTL5g
-4EhG2qTwWJ/za666O3Kuvdo4vAe3/tU0bjgMDUqLV7FaAHBAY5sbANk/3Z5ZqQlm
-5tJ13RCdZoo2qqfyI4uAnmiceK6cKsk2bIP0jLdHaPsF+x44tK2iGM2T5+JGEwak
-v0gQ6Ow8aw2mGzHBcp4hRbdgVcHgD6cjAE1FprGSt6mFn4BYlbuLaMIJuPBYOcBr
-zcoJQ6SNbxn+p/hSyPMHSwJLfTKMp2pohR496vxIEDLJWkhawUA=
-=YlTg
+iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsUiA4ACgkQ4uH2UsDf
+WyEDQQ/9EYgK3f8KFz1k9eSwfvRwkZOx8P319A4Rkic2E9gX4reZ6lqfyHAaLrYC
+jaMQCZWhp7xn1AmHYq7Y7VKhElOPCcSFalFluO7VviMGJuFGL2lcCQcJil93soaQ
+qo/J2ZkUfC7/GSgwT7kzQyWS9/heIczqawllgx4N0xN+j8lEOOZ6Bc+H8okJODhX
+Pp4yDpFpSz/ThbC9LzPs6ipq3zBXruDIK1CubdcqVWf+o9Cp5B7I3leYYNdAudME
+IxYrNBiBi0gckV8+8VqVGn26GQXZutMtkUsUq5NHDSbOkOYVfyqnuq/LRXQgfDxa
+/n7FkFpfYu8rPjDUZb2XndJTjD0844H55DVOsSeeyu9ItSSGgIr2AkGNJsdtG0FO
+92V3d12IiPMH/aVdibMbv9fpdxRgB08ei6TZA7pO0J2pfKxkSVdR4Hx+0uEwO4r0
+bi0LtKX+DhQWH8TF7HMi0WGKfWPuamKcd2Dw+gDuovQXSOMcUkJqsY+/TUzDCw9z
+GcxRUk70JmSvCVEyRfj1/0R84zze0T7jWiFhu+Ktn0SXsIE5yz9YZKrm6racsA5i
+jEdJJrz0sY8TMC8+F8h15bDilePCE3QrXVGSU4gLa8qR4rAsWR2DHzji08xVDxiG
+WsY1QvV0egL5orJ7Q+AOSREci4CWUBYKtleZQ63RA6/GACLNri4=
+=bxHD
 -----END PGP SIGNATURE-----
