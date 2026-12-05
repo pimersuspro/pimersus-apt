@@ -1,15 +1,15 @@
 Package: pimersus-browser-db13-boosted
-Version: 4.8.1
+Version: 4.8.2
 Architecture: amd64
 Maintainer: pimersus <pimersuspro@gmail.com>
-Installed-Size: 395
+Installed-Size: 564
 Depends: libgtk-3-0, libwebkit2gtk-4.1-0, libsoup-3.0-0, bash, curl, unzip, inotify-tools, libnotify4
 Recommends: gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-pulseaudio, libgnutls30, libjson-glib-1.0-0, libicu67, libxml2, libxslt1.1, libjpeg62-turbo, libpng16-16, libwebp7, fonts-dejavu-core, fonts-noto-core
-Filename: ./pimersus-browser-db13-boosted_4.8.1_amd64.deb
-Size: 187942
-MD5sum: 4e47ae5e407e15541b64731e95f5a7fa
-SHA1: da1500adbacb0a3e45262c29689cb1a494151922
-SHA256: 46f71330b2f3d2d8bf398d4cf92530405bab522eb01e12e21008f54708946c7d
+Filename: ./pimersus-browser-db13-boosted_4.8.2_amd64.deb
+Size: 247398
+MD5sum: 66c3727899093f7598beeb220e3bfa2c
+SHA1: 112449958ec2d24ebd670e95f698cd307432511f
+SHA256: e6a6f89a6c8a917cbf9f8b894f7e0255244f46b2b88d56e149e340ed34448212
 Section: default
 Priority: optional
 Homepage: http://example.com/no-uri-given
