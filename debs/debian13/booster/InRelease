@@ -4,40 +4,40 @@ Hash: SHA512
 Origin: Pimersus
 Label: Pimersus Browser Repository
 Suite: stable
-Version: 4.8.2
+Version: 4.8.3
 Architecture: amd64
 Components: main
 Description: Pimersus Browser packages for Debian
-Date: Sat, 05 Dec 2026 01:24:36 +0000
+Date: Sat, 05 Dec 2026 19:57:58 +0000
 MD5Sum:
- 5bed25e4249780a7ee9c5a7a4e1eac33              977 Packages
- 0d6cbe3e11bfb01bcf55aec0eede74f5              607 Packages.gz
- 7ac40b05e28c8301a0875af4172330ba               38 Release
+ aea1b7c4537d1b9b7fd5fc653b8a90f8              978 Packages
+ 53a857350f49815d0b5b7c350876e114              605 Packages.gz
+ d7523b44c46fd3bfbbb2607454fc0238               38 Release
 SHA1:
- 358005ac02c1a29338928d2e68e0acf79e8db9c0              977 Packages
- 68e28815b0e13424b0e569af68dbcd0584aba70f              607 Packages.gz
- 07dfbc13e3d1e487fb2d860dab62f935a5e4cd24               38 Release
+ a2c836548e3f9a6f460169b6292c20c19bf2a30b              978 Packages
+ 278495081b0baa030c66520caf5ec1a71c84083d              605 Packages.gz
+ baed7d436daabd1b245822e74fe9d8cde41b846b               38 Release
 SHA256:
- bd938356d04a1aa545309c979e00383d4e42ee92aef78cb21d5bd1d9a8a1f661              977 Packages
- 339f6e646b231211cb3f365eeeda0c6b952d8cdebc7e471fc98dc9454f1475f1              607 Packages.gz
- 7683707ffe01512f2619a51637dc626bfb45dabeb4eacb7d957a05c255976c14               38 Release
+ bc465b2f6f56d68be4b794588dbfca64d8b25f18a0b0f8194e86a9e4ee67374b              978 Packages
+ 9497c39792386edf5cbd697fb47d23fa7daaf0b8b8da7b2bcbc358c1fd430f96              605 Packages.gz
+ 724d172e5426acdb7c5484e3017f07d5315523687cf2b1ca001353a971a7ed84               38 Release
 SHA512:
- 0a44bd4185b560c102f30175031fa33ad6f87fad3aa9bbddc7cd207278d062dff229ec5713b834ae7c349781ffcf4cfbbd7bb5b3f213a943f3771fe7afb67f87              977 Packages
- 639c232496e39f56aed61d96ea5b79c5dabdfeb0ac9b613e1e4566de130b9cb518e2e1f96326a186b23abb86e30a8d10c2f2d8885e46a092a7f981ddf2adf797              607 Packages.gz
- 564693b648e086e7565980ccb2db36e6d798c6516137e7378c060a5160a2f59eab8c4adbf1cfa46805ea4647f781ad86e3d40b3b844a0040cf7352fa7ac0f377               38 Release
+ 2ba9b190cfb8f3a51e703ece298111c190b43af053b9a1e7b06cf97cc6976fab307f2270b91a65e4e67c1bdf5488eb6f71c3fb4e14ec7230a96346aa00631193              978 Packages
+ 838371e749bb6818c349032995483705322255c9aaaa0dc6007539e6bae567dad845bb774dbb76dbb4a2a79d21e078e3d5419ffe83045431ffdee16e304a6fa4              605 Packages.gz
+ 4961399322889698cf8e59ce93c09ff7f1ebcb576c3704b18565aebf2dfd8b3dc30f19334a504a3d24834ff99d1bce3632cdaa41750a1367a0850cfa5abfc2cf               38 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsTZ/QACgkQ4uH2UsDf
-WyEeaxAA0ak9ljHvcgeXFSaV0riKpCgLTV8VtxF0dGkcPXADJ7RCXGFhdBBL/15J
-GJE+d/Aw3MmLBlpx5lxPs8TVXMN78H6fHu3N1BQ+xX6/Vd3z3lzCMJdkwxkyCB30
-SreGVfqqZbhfKemP3D+6q/R+5LwcOeM3a3mSP13K8DcHOOwvKfl8Fh7dVyIs4CIi
-NSsQj4cIFc/olgae+6c7TmlLpRTHknA2R/H0CI2o30Aw53yPHrk9qBnHEdDJQk/B
-rYXBfsMmuHKuy0FxbsXPptcHkcv8UijVODy9D9A3tchyYFT5pyRlEy8U63GP86Zn
-0Cuv2Aca9PeMi/jQhsG8PJWT9u2iBval1Up/I8jbq68wyraYn99pMZCa16I8z5/k
-9KKdGwMPaoLpGJX/BssmwiG+Vpv44Z8X5K06EWWK/6arPKvChg3Tn9/8MURPIMUx
-sDVQR5UrBBtiDlq8LeaoF5bsXqvDzlg/j1yVmEpsMsdDTYInnu8hkPI3fupbNKXe
-lhlzQorRfg/57hLsBzdfaJ4NoXc/f4tWFYfyjhCFVJNp249p7nJCQhZTzJV0lHGH
-Ts5uVQd5liSoTydPCYNjqY6g7NC3v4DNdrgLjBP3Mw7JJMutYlx63aOk2a+gaSnt
-Y/SXbRJY9Ja8+0tYcwNFQ57RqFYwJNtMULfFt3PQUoh4GCZHDOM=
-=Y7Gc
+iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsUbN0ACgkQ4uH2UsDf
+WyEQPg//QOGFyZ8RouHCzyMVNI6BU1OKaW1+BXjv4KRrxohc/W/byECAnMiwVlw2
+9yC9lGXEJ9RpAdsobACMrIKLcc6H8JFnduxDXH+Uygku5s1Hm5uCLSO9PkWCpDlK
+GGB390aSDrgt1CbghfVHV+2JjYvjK52c5JORmrFU7I2iEVRrk7Qnr33qwXEusglm
+l7EGBMymYRgGXbdl3DI8r4CV2TvgmUAZKTpP6Q5HaBQcgcoOulIq+pfiQQsH58zr
+UZbQIOMQ9V00w/z+8A7EpEOZ1qKIRkE1X9Ee+W+sjv5WQva2tHc+F8HhxRRwvQlV
++7gEAIS8rCStMHiTZ95K1NnnRSM1X+BVj/Sx9Gl+6KH1oaJlBNNq/IWOUcHiqB4q
+h6c3SjU68XCU3S1C8sooy8fHGXN0eQoEfRl/PA2sY6rcqEg7VmsCMMFVRVRFXP4g
+ZpfmFYkxG5k5FmkRV4M+ducO4vuFtELVKXH8+co5PMHVLHf6i3Kw5jHChhWyX5B/
+RJxDxGEoj8fL6jCfKX5HPZCyTUI8zWhSRBPEo8hmLt4fP8G17eQJ69bQf73aAbgf
+ssNr436XUJb+wVjFO+y/fslsG3hq1wI6IWm7ob2IBaQkGX4W1JvCGahdivHaRCrh
+t/VqlTW3HkEEs9Ru/cURJLauVejLkmBB99X6aCMT5e0MqRV4eC4=
+=Tz/7
 -----END PGP SIGNATURE-----
