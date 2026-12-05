@@ -4,40 +4,40 @@ Hash: SHA512
 Origin: Pimersus
 Label: Pimersus Browser Repository
 Suite: stable
-Version: 4.8.2
+Version: 4.8.3
 Architecture: amd64
 Components: main
 Description: Pimersus Browser packages for Debian
-Date: Sat, 05 Dec 2026 02:05:44 +0000
+Date: Sat, 05 Dec 2026 21:21:00 +0000
 MD5Sum:
- 1631af1a20b02d094cdf53b82f72d114              973 Packages
- 7783cc3a3c65371bf5afe54147a1a6fc              598 Packages.gz
- a3c3b8a86485da5cbf99ade9087348bf               38 Release
+ 6544a3a0d89b5ca73a118d1bea91e2c4              974 Packages
+ 5a41c31bbe538d2a3b6dd65a73ed67f0              601 Packages.gz
+ 5e8b6050c3cdc58dd5555e01b376b3ea               38 Release
 SHA1:
- c790df78a9e93aec604956e92f185660e7cce616              973 Packages
- 37fc57e4d620f713605c08c4c91739186213beb7              598 Packages.gz
- f1f59f1d3fd8e5df837dd8419f69c4b8e0c4ac19               38 Release
+ 79837049b08a005b6cf13e22dd1fe802ebe102c1              974 Packages
+ 3d1636316eae7f83800788b0d912df0685805004              601 Packages.gz
+ 219166c79e3c8e53c41b7923ba45483bae72f178               38 Release
 SHA256:
- 21a1a94060551d5ede6c0a604f7586d67773fce1610d366b6da4f4ad5f27174c              973 Packages
- 374212bef089b9652b5c58d2ad1f159658c9aeffc054794e69ca683cf2e7ceb1              598 Packages.gz
- fe7d2373afcdb0153cce8b00ded9c16dbe690c75f7d8593808807cf801942f06               38 Release
+ 7087201e2cdc7c5da0f6185cb277636ac105050a448c2bf295373bddaeabf9e6              974 Packages
+ 94c82b6139faef58333a514e8faea6312bd2019e3648934f86d524a71a5ab54d              601 Packages.gz
+ 4794d16de2a7e3d66c85ea86ff373eba59fb3b2fbb75dcc0724bae73c38ddce2               38 Release
 SHA512:
- dd4a5d4a6f2a2c6a9f80d2c80510fcb021b0fc05096b865981e25f9a0b6466e880a9e1aec2ecca6f8da87e9a244cc8e5a3f10de0b984b3c44c30b2097fd2b082              973 Packages
- d83ef04ecd08521b2a75020c53f404019b9413e194208a5342035004ba1e3b4b2537179589f4defb91d64bd99ecb93eed443ddc2c737002547ce82d3f6f9cbec              598 Packages.gz
- ffeaf081cb709d23b74939ecd26be8d93dccb643d7b7426001f366d7bd01965835a2363f4860641eb35416b3c2f4f28785c2802b36da749b6ad1013c1a5ee9d8               38 Release
+ 7c75684fbd2eb04c4c18aa84cdaa7aaa2ead782d83181f57e47e6d71313b2c33003cea59c8ce3bb0e23e87c97c49b6ec409cd858f8f50eb79b864574b66d93f8              974 Packages
+ c920dae293e99012bf55cf1fa7aebfd8288e1bba5087e7f312e375cb22638ca025f2bb1fb45ad972b83c895ad6c10cb8b25bfc425a45fbe1134da2fb0e4f11b5              601 Packages.gz
+ d6de77e11e6cc776690a926922efd536f67b98046768d70526ee267a3c2f54da8f73b3ed160f8418d90c6cdeadaac82c7abc653730d619663261a39551200838               38 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsTcZMACgkQ4uH2UsDf
-WyHXFw/5AUhGxKNcvvB/9wgfMz/eglbXjknA0MI81HzyAOh8O+HV2N+pSrhPFxXe
-RraQF2eJ1KMtigMOH/hXxxqMo7G5mEqzUkId3mVDpsqauA0PAERKb/gPGrZiAQVQ
-ayjOCKDoaY/teyu6HflrdiV1fBrdtfTFR0PPWYr6OdPpAKNWLoqDuXNUSQBu4Z4E
-u91t3uCr3/Vg2mYAOIQtIoFMGI/0ZrebUNgVEO8cykiauQho13zwqrWWGukT8FJk
-YMLX9TOHV0Cr2LfOPruhrH//WBlSJKACmmPS6DA/AYK5+A4Z21HYCxC8uvK/OZ0L
-5jJwW7GqNKbR5BEtmBLS79mpOMSvqdBCr0EpRE5ufASI2lXIfM9/UVRhEFj+3UHP
-okdehVKPcniLQfigCtJvycSrPRdTMjzcCpbm4kHbelrycg5ylwEvrl2BGdPwYJmi
-AMnlh7xjaTLFA/I6K1PB8NZ1TjYmgNKD7hAczS9usY/+FUJy75vMW/T8p5NZKuCd
-HyAoUHsC3L4nqBi0G7aAxR1Z3wgZkpyIwFSzmJnsEWyA/6iVqUrbOt6uqyPTuYys
-xKR0CcprI9zipLDyRT1DUxm2TqGHJgRtuqW8dbWYmzv3Wz9VQQFhnphB1ESA527e
-tIojUrLGJv9nyLwcjngCXiYSi38U2XCP4O3OIGAIsMMhKqWzFh8=
-=I6lW
+iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsUgFQACgkQ4uH2UsDf
+WyGqbw/9GKPix1TfFNvW0BoADlU/eDjongEpw29Drn43syAf5OyDKQcWh0jgCXhC
+aothEiwrh5WdJCegY3y1KDtqUIWrayDJ8omH5YaxoZK4nfx+zu5XChEtCDOZbC+Z
+XSYNkfEt9FhA0OIX3ZzX6skYXNREmgoYDTcGihH8exQfjQW+XTNv+kj40CAzNO9P
+j8E8qjqBONFvR/g0ZMN736aseHHtWAAkM/Tnc3SPMl/Oc86s/yBZM2J6U7ZZHl7C
+uG7satrpU82jyy0kWwi/7G6IpEC19V/+XS4iPpCWg0UVWKMuDWhRMCuIvSwDaarQ
+/6fspYD5LBAbOAOxaBZhmNZeFSQtke3iK9ZCyfMBurfOQUkgKtlrEscj4aFmwJZz
+i/r/EWs8lw7IiZDVOUT1gRoN9CIAwI5Tp5/tDooas9wI5eJEc/f4zgfOy6Qx0iFT
+dQWOX12eyv74DkY4O46MbuJ+ydr4qfELbqWqV3CgjUc98d0E161OkOY+T7E390d7
+WqJQznFoZ22YGl05P2Y7kjlegb/akhNmlRG7FlEGaHpNlRZT22CpslyO2is2hkqN
+GWKXt6c3CP3g+SJJ2v1B0cPbDhp6gyRNXDD/+c/HGopV6wJTq0I/pOWPqQzT+iEJ
+5k56syS3IE6Skq3K8POq3QPUDk1PjfwzoSwRUCkiwWzBLU2IpUY=
+=5cLO
 -----END PGP SIGNATURE-----
