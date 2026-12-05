@@ -1,15 +1,15 @@
 Package: pimersus-browser-slim-debian13
-Version: 4.8.2
+Version: 4.8.3
 Architecture: amd64
 Maintainer: pimersus <pimersuspro@gmail.com>
-Installed-Size: 564
+Installed-Size: 1836
 Depends: libgtk-3-0, libwebkit2gtk-4.1-0, libsoup-3.0-0, bash, curl, unzip, inotify-tools, libnotify4
 Recommends: gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gstreamer1.0-pulseaudio, libgnutls30, libjson-glib-1.0-0, libicu67, libxml2, libxslt1.1, libjpeg62-turbo, libpng16-16, libwebp7, fonts-dejavu-core, fonts-noto-core
-Filename: ./pimersus-browser-slim-debian13_4.8.2_amd64.deb
-Size: 247408
-MD5sum: 534c0a3f422d18d79b25c7f127fdeaf1
-SHA1: 74a8f28380feb6d3337090e1b0834014f37f178c
-SHA256: 8e6ac398a3d0e3b73fa00c6d2a268a288bccf56d6adef063dc89905e9bedf074
+Filename: ./pimersus-browser-slim-debian13_4.8.3_amd64.deb
+Size: 794138
+MD5sum: c51ce5de4eb9f0a1dbd1636e63335d85
+SHA1: 0410c3ad6c1d11c33f142abf18296b0ed2465646
+SHA256: 3aefe44b90e13a9ee56cd45f4cd86a84fc4cf12e7f9d07e3df9ffe2972356ca2
 Section: default
 Priority: optional
 Homepage: http://example.com/no-uri-given
