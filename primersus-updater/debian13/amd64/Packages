@@ -1,0 +1,18 @@
+Package: primersus-updater
+Version: 1.1
+Architecture: all
+Maintainer: PrimersusOS Team <dev@primersusos.local>
+Depends: yad, libnotify-bin, policykit-1 | pkexec, gettext-base, procps
+Recommends: policykit-1-gnome | lxpolkit | xfce-polkit, cron | anacron
+Filename: ./primersus-updater_1.1_all.deb
+Size: 11264
+MD5sum: dbac828bd773bbc4cbdd057f0c7e7d90
+SHA1: 312c061f51719f5cb6a4de0d19b2c3e8f5946107
+SHA256: 3baa344f3b12739a1a79f3878e9da85bf04cacd8c98856935cd12942ac201dac
+Section: utils
+Priority: optional
+Description: Lightweight system-tray update notifier for PrimersusOS
+ Displays pending APT package updates in the system tray using bash and yad,
+ without depending on systemd. Supports Xfce, Fluxbox, Openbox, i3 and other
+ EWMH/systray-compatible environments, with English and Spanish translations.
+

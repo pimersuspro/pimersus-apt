@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Components: main
+Date: Wed, 23 Dec 2026 15:38:50 +0000
+Description: Pimersus Updater packages for Debian
+Label: Pimersus Updater Repository
+Origin: Pimersus
+Suite: stable
+Version: 1.1.0
+MD5Sum:
+ 9f68002cb418de324fd03b9e2b0a0db2              805 Packages
+ ddaf3c3d9af7feb148772c106f8d0643              546 Packages.gz
+SHA1:
+ 8bc7c98ce17bbfa632777a451ecb528996d2cf78              805 Packages
+ 8864f1ffcb3958caa53f3fe445ca2c19f264d21c              546 Packages.gz
+SHA256:
+ 792d54f9bccc2f454cb93fb4011c234258e61255d8d7be7b20bdd2986cf1166c              805 Packages
+ 32e67f76c6454885ffbbeb4c32c7403362c58f3b8e4ab1af178238abfaed7549              546 Packages.gz
+SHA512:
+ 32acff15e3002b2371609423c46a939054f0a979baeb815650a675576ae4db70afd116f7afc31aca4e263acc90662fc9512fafe08a0bc61dbbbf765c2eb91c1a              805 Packages
+ 1ae7dbd2c71a568c8a3196f99b0d455b206a9904e4506eea9dc1d2696699a7eaee75f0695e8e10b67d8e5dc0e3d008150cfa3aa452df17f296b9f87c02339ccc              546 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsr6woACgkQ4uH2UsDf
+WyGl3Q/+JuRYBW6XjgzkRgWpzqqNZOrKnuIEpjBz8Hr7IVX0BXb7rfPl0G7b+JCU
+ZwC9aj8fhWmZFRzIuDh003Od31sF3zBNUw1ReZaFyP4h8K6vMq57aUH15+Wj2aWd
+qFWKkt/RnolMjTcfA709mUkYu+v+4/C336SFOpg0GexCcSCdlDoPFA6QOMuQ02bC
+fNCXr72D1x0PMXdEVAEij/m4Lm8WQ7ngAzawyDc80bPMweTay/QNjY2lPyf/tMGe
+TgCM0qTUbkKmxkeXRXQ5w6rmPLbniDYW515I1CYuW4nLo4Qbqv6Klv5qkwVVHA0I
+D/KSY7Q88PZISH1tMKqzbPH1ABsd7q9aYttbMBKQtIxi1+nn28VY7MoXvzPnBseK
+Y+bILPOY4mroqlGFdPzKmO9pgwV6gH9+dO32YwWazzEJ0P5soYvl/i1JttftyfsZ
+FfUjXoR/levvAegFbFsu11tHxBTfZ1uhqL7L/5EOzVFzZJJyK8bcVDaXZVlPSNx/
+6akY/RRIlc5jD+Jhl94JaLw0xl/SyFOc+Gkp/CNtVFus7KWYfb8DZTAVfnQalyFQ
+AUHEwpHi04Zb2OSk0FDsQlZ48PivQJFlrpwLcMbRo9mw1D8DnL8su9vs3g2KHlY9
+aECEJB81NCSwwpzSntu/bfYq8x/UHcmfKiGdlreHZyhTbVmRje8=
+=6dVF
+-----END PGP SIGNATURE-----

@@ -1,0 +1,20 @@
+Architectures: amd64
+Components: main
+Date: Wed, 23 Dec 2026 15:38:50 +0000
+Description: Pimersus Updater packages for Debian
+Label: Pimersus Updater Repository
+Origin: Pimersus
+Suite: stable
+Version: 1.1.0
+MD5Sum:
+ 9f68002cb418de324fd03b9e2b0a0db2              805 Packages
+ ddaf3c3d9af7feb148772c106f8d0643              546 Packages.gz
+SHA1:
+ 8bc7c98ce17bbfa632777a451ecb528996d2cf78              805 Packages
+ 8864f1ffcb3958caa53f3fe445ca2c19f264d21c              546 Packages.gz
+SHA256:
+ 792d54f9bccc2f454cb93fb4011c234258e61255d8d7be7b20bdd2986cf1166c              805 Packages
+ 32e67f76c6454885ffbbeb4c32c7403362c58f3b8e4ab1af178238abfaed7549              546 Packages.gz
+SHA512:
+ 32acff15e3002b2371609423c46a939054f0a979baeb815650a675576ae4db70afd116f7afc31aca4e263acc90662fc9512fafe08a0bc61dbbbf765c2eb91c1a              805 Packages
+ 1ae7dbd2c71a568c8a3196f99b0d455b206a9904e4506eea9dc1d2696699a7eaee75f0695e8e10b67d8e5dc0e3d008150cfa3aa452df17f296b9f87c02339ccc              546 Packages.gz
