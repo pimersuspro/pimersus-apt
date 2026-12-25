@@ -1,0 +1,29 @@
+Package: pimersus-server-support
+Version: 1.2.0-1
+Architecture: all
+Maintainer: PimersusOS Team <support@pimersus.pro>
+Installed-Size: 92
+Depends: apt, gir1.2-gtk-3.0, pkexec, polkitd | policykit-1, python3, python3-gi
+Filename: ./pimersus-server-support_1.2.0-1_all.deb
+Size: 22724
+MD5sum: 92c1adae9ede1e21b42d016e28c0c3f8
+SHA1: 8750b4eb871170e788238f0d648d8d478f06a8df
+SHA256: c9d8d476a0a089e0c94da1583b5b47346f254c84a077edf7de6950e4f7387396
+Section: admin
+Priority: optional
+Description: Modular server setup assistant for Debian 13 / PimersusOS
+ Pimersus Server Support is a lightweight GTK+ 3 graphical tool that helps
+ turn a Debian 13 (Trixie) or PimersusOS workstation or laptop into a modular
+ server through independent, selectable profiles:
+ .
+  - core-ssh: OpenSSH server, UFW firewall, Fail2Ban, tmux, htop, curl, rsync,
+    and unattended-upgrades.
+  - web-stack: Nginx, PHP-FPM, SQLite3, Certbot, and python3-certbot-nginx.
+  - containers: Docker Engine (docker.io) and docker-compose.
+  - nas-lan: Samba, wsdd, NFS kernel server, and Avahi daemon.
+  - headless-tuning: Reversible multi-user.target boot default and
+    systemd-logind lid-close ignore rules for 24/7 laptop operation.
+ .
+ Includes dependency-aware Safe Uninstall with Essential package protection
+ and PolicyKit privilege separation.
+

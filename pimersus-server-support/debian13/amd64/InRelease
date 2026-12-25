@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Pimersus
+Label: Pimersus Server Support Repository
+Suite: stable
+Version: 1.2.0-1
+Architectures: amd64
+Components: main
+Description: Pimersus Server Support packages for Debian
+Date: Fri, 25 Dec 2026 11:40:29 +0000
+MD5Sum:
+ 7141c2d2e5550b02a6d9d0101b0b0e2a             1317 Packages
+ 898b726297f4db1d56def97502e2b833              836 Packages.gz
+ b1f56238d5c4c2721933f7544338fe0a               38 Release
+SHA1:
+ 2b1fc34d29bb4ad57c1bd329620533df030ed4a5             1317 Packages
+ 18d9b4f305af388564f9e35f3626543b0636a0ed              836 Packages.gz
+ 4206eb2750e8584693bf049eb6866f09ced0b3f4               38 Release
+SHA256:
+ 4c088ec1e9eda8d072ab99811383d2fb202177e695dea1dad3785fee69a4307b             1317 Packages
+ 4c5d39ca3cfe106e33ec8d558864fc44ad13b7fba161bb69b91129430e886f29              836 Packages.gz
+ 10116291440af3a9af1ce31edceb1bb8b948eff0f482cd6a0c157b26ab64dd2b               38 Release
+SHA512:
+ 7494ba4618a6e8a58d81feb092581eace95595a1cd8c92803d89bab78dedd117c3961421e5cdc766208b71a1369bc65e3f662063eb6b4d6fecccee48f3ee25cb             1317 Packages
+ 35e2801abcc08a15417be2a2daea48a461692d38370b5dd6a07b81c9a7731cd52b1dbdf943ad4a5a1007e3debfa25a3955a5fcb2c96326e71f78a4b63d094ce4              836 Packages.gz
+ a80d5bd6983962e2de61ffe1248ae55bb9d8797a3c2ff92b64816179682a0c8e4ec482c30337cf55be1b48f67dad0de2353c9fa695c732fac1b1dbe1c82dc3c2               38 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsuVkkACgkQ4uH2UsDf
+WyGMPw//diLHUiGzvNQu9uqGDG0ncw8GJ9Z9Ze0aDYRrShHqJCVEekYaLMcW2GMk
+0KrSkSYZaeJW0dAUWNTjZ7wWOFx8raRd/M/UcCZUP5xUmGC0tUHj9uYmCZFOzP6V
+2NlBXxPT65bRlcMO3NQw4GjhbAkSS/UHOAbWfdZYOuoeTQEWX8plZVAoQDPQ77Ew
+F3uGNlsbpPF4AAv50SIhLpjGqExCbhmlZhGZNjxnu4QLh90mFF1u2SPCAuvt3ifK
+YsuTWu1qj8+5ZbrQri6t5MXYUmTDW6/H2yl+SgFBIklJEauWSSjHRlHkdfCJXOya
+XKS6metEGJEo/NQLGjJ0Bc//gw9ntCwWcT6J38c2hN54aLlo0hPGp7V2QXV2+//8
+wsfePlZHmd4qWLbn8EaAqdsMchqeqpPJefEg/hKU8wn1w9BQckqkFhkGKIvOTAlU
+0RckLtMmnznLrC1IecCrymbWL2TO+qDUqrHEJii/rn9xbTyaaaTfuTbfNCrhBexi
+5pdPQ/sUh2eHP0qKcS6WKWyCDCIMndUuEVRmHeKbNQY5dpbjFXpCBtOqIppxkFhZ
+L+ibwnNmj7ru9a0/psIy6wCfpr4v4kLC3nx9E21JqyuY3eeVTNuopOdxg0M/cW5w
+FQszPKBPfnT1ZQZg05dQfKdj/YJM4Hmc0jart5diYyTS5HzGRb0=
+=We+B
+-----END PGP SIGNATURE-----
