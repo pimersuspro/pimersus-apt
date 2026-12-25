@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Pimersus
+Label: Pimersus Plug Print Repository
+Suite: stable
+Version: 0.1.0-1
+Architectures: amd64
+Components: main
+Description: Pimersus Plug Print packages for Debian
+Date: Fri, 25 Dec 2026 11:30:47 +0000
+MD5Sum:
+ 4ed5914671775826e85be02ca40b5c75             1085 Packages
+ 5ad3969fbfe57c2bbca52bde0f596b2d              634 Packages.gz
+ 3e00ca217b489f16b2a013c53a0d97c7               38 Release
+SHA1:
+ f41b7667dc29d4a8f402663fcf889094dea82477             1085 Packages
+ 7f89895f8bb752ab7d1cb04502ce5bd89b803f88              634 Packages.gz
+ fb7160361d4493cda6cacf5c4d59cc93b54d19ae               38 Release
+SHA256:
+ 973ff34f2bb558c91b94622c79d04a51395ea380edbc784f006f1442da0e9f2b             1085 Packages
+ 55abe3643f204222e1941a39f47cd4cc1e48724fbf88dec1d2dddd9be1fdb2d1              634 Packages.gz
+ 3129f1093bc252e490bf651e643f1d654accee11ad1ec03ee8e526bf0d98481d               38 Release
+SHA512:
+ ca9c36226e718897f8b9d3dc25c12c513b73f92bc687b131114afb183a7383232f9c69a57c10ae03ace0acb39962f4a7afb47b546e531d5fcbfd74142db305aa             1085 Packages
+ 33ce6f720d5fe9c402428f7b3f5180025aa478171eac01e2a19ed9eaf55429a52811f34d204aa4c409bd44532859822e9e1000a2bbcbb2f1d491c28dcba6c296              634 Packages.gz
+ 39176eb3c855711048bca7012984a274a512a5e53b070fae71ae8ed4d62bc0ed1803315868b0c44995fa1f6fa90802aea6ea4715955a2ab3a12c22a82f6981c0               38 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsuVAcACgkQ4uH2UsDf
+WyHCDBAAnhSxGeSctjA+IlPMP5MW0l1bWLSMRn1KIbTI24xTG2Aby/Q766Q2oxCi
+OVyPMvHWrHLvz53R0QNK5BGwyTPxSsPQN9xHmgy1hs5h4DwkV9io1FkE641Qu+ks
+j6RbkKPcG6LScpG385amc40LoDVem4tDIuTyHbA6MDKy6pgPO72fS6aiJFkIpkL0
+5n65OAVD/J5F9wOSnKuSWESOgOl52RnIBqTfc+fVQa6ZUviXYls9lZbN94ryWXkS
+YEqVP+czhAPyK6YSUyOakyyvGA6EGtA2Y3jd9IZXM4bNq+QCPbaHUox6ybXAtd1s
+B0qECESGlZXkv0QND7BWHbrB5e4ZyFTtbCmHAoJu7tEDzsfBZl/MXMAvgO32RBLH
+VIWYRVv1OWT5fCPwr+fMY1xQczhmSOEfcyR+j2GhnJfxoeHU/E0caFTKzX5OhRWM
+GDE0q/hx9+Zf8dbny4+5O4Hqumf33rI1fOW0DA8GTzfs90lQloZczEcpgQehfJaD
+m4TsT4el/FdNDYVZsEzk6t0N5a2Er/jHx64xvd6zlxmth5TFCIGDEdy2gb5su1bN
+A/zP0TGRhBLLqv5Rf8LoZwaxD9bV0OyAU6ed4Jc8UuRiFpw4p9NO3LcBOH+jW9iU
+PEWYtiyArO/UKPijNp7Y6zjfGc/3yb+fkzskyi97y65yASQxP5I=
+=nbHx
+-----END PGP SIGNATURE-----

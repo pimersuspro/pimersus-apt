@@ -1,0 +1,18 @@
+Package: pimersus-plug-print
+Version: 0.1.0-1
+Architecture: amd64
+Maintainer: PimersusOS Team <dev@pimersus.pro>
+Installed-Size: 162
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavahi-glib1 (>= 0.6.16), libc6 (>= 2.38), libcups2t64 (>= 1.7.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), libudev1 (>= 183), cups (>= 2.4), cups-client, cups-filters, cups-ipp-utils, avahi-daemon, dbus, pkexec, polkitd, apt, udev
+Recommends: ipp-usb, printer-driver-escpr, printer-driver-brlaser, printer-driver-gutenprint, printer-driver-hpcups, printer-driver-splix
+Filename: ./pimersus-plug-print_0.1.0-1_amd64.deb
+Size: 44232
+MD5sum: ead1e4fed9872732a35b64ed9aa01ba8
+SHA1: 00f9c9e61346d35655325462804ba744162c0977
+SHA256: 46310e8f7ba87cdcfec0645bcdddaf18e2d81083b62ac897c7e54d5e7bebe251
+Section: utils
+Priority: optional
+Description: Administrador e instalador Plug & Play de impresoras para PimersusOS
+ Aplicación nativa ligera escrita en C y GTK3 para detectar, instalar,
+ diagnosticar y gestionar impresoras USB y de red en PimersusOS (Debian 13 / XFCE).
+
