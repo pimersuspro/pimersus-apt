@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Pimersus
+Label: Pimersus WordLock Repository
+Suite: stable
+Version: 0.9.0
+Architectures: amd64
+Components: main
+Description: Pimersus WordLock packages for Debian
+Date: Fri, 25 Dec 2026 11:59:29 +0000
+MD5Sum:
+ 81ea670cf4cde30a9438db619e11d47e              757 Packages
+ 7a302fe9615d10a0d6ba29929a629d28              509 Packages.gz
+ 5291095b896c1852746d992cff0f4e1b               38 Release
+SHA1:
+ 2ffe4bdf1ca999360d78c0cb27e0a50bde84628a              757 Packages
+ 572c2f856394593ffbe13290d2bfb701426c2318              509 Packages.gz
+ 1e161914054bada0eb6c3a0aad2be959dc36ae0b               38 Release
+SHA256:
+ 53b36e042bf148ea27d77ffbf04354365c29cdc930756511e79a7aa25dbc05fd              757 Packages
+ 5b1f659200b8527d9ac9aa4b2c5003f7c03b00b86b9a0bb1d5396ce0731e8076              509 Packages.gz
+ c5b366a61cdd11c49cd3d2b50e971f5d2ad767bb4c5686c77381b29ba41d3e9a               38 Release
+SHA512:
+ c4bf7e1992d19d8d571d2a60f67e8045bcf06cd039f0835fe346113ab2dfc3275b91af89196f642b37fffe03773533126f75f34e3a5cfea6300fd046b8925795              757 Packages
+ 0f6dc79533283f82d856dff27387e5c91f19f6e26891fb9c59727f69ab5342fc440bd098d0cb225b4a72184025178dd863822b4a7183eed598dae6bfe79eaddb              509 Packages.gz
+ eb8555b0bc2d54e7128c7c889d74afc791327ce208556bc31a1c3bb9685cfba24093f837cc11530a0defd3eca63f5b2f8c7c8404afcc2298d919ae544c64db11               38 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsuWrsACgkQ4uH2UsDf
+WyGM4xAAumuLUsazaa06YN/KcXSXUQJdn29UvuUz78ZurfG9roz+OI67epCzmxzA
+PvwqwIbCZHu1hLwYbmg1hKQZo3CFnQMhAicj520s8VE59TB2E51JPD0phQ7qTVMO
+x5J5ddxk7dv0WdxyFkcZVCE41zJ+RBOa9hOI/Pj0IMLgUmh+pg/WB6NIB1nfyLXU
+Rl0m1+NUBumvXKe8CN9q8F7sXFOhwyqKe0FPXXIedy/wVX5n2v/EETynTauGojko
+VsJ+1egGZZfxFS+9pAdXsb88q9QwJfNE3n8vQD0XUbVux1qBcj6Ug7RMVBtLwsrC
+Mf8nlmFC3io9sQObvCtpd6aIst7L8ZP0BbzpFwMUCa9YUMhgiVHjG13Amss7apgy
+co5v3vu7aql73N+3IB+4xz2747aFt0vDxAFTIduM2ZIOoIIKF7d+mIa5UElenrRH
+EK6r1vdvYy4yhRAPZRUAIdfzKy+LbhmVqHp2vj+8oe7RHC0dfO31r+2zk+X9/BcU
+kcTaaHGpNmCVizNN3U+zNry2VlV+JY39gaDfw0Gys8vsOM0rmYiXN6t9z+CHYEWw
+FTgAfuKZWe6um/nHYQjHxhMCv/irbAA7Jr4Oggb4ZT5QyCZn5alcPfp2Da8ZNDqG
+EDG38C+dREZpctKKvtq9Vcaff9BN84oJdrIEo2SDrVjUvmMpTeQ=
+=S7wt
+-----END PGP SIGNATURE-----

@@ -1,0 +1,17 @@
+Package: pimersus-wordlock
+Version: 0.9.0
+Architecture: amd64
+Maintainer: Pimersus <soporte@pimersus.pro>
+Depends: libc6, libargon2-1, python3, python3-gi, gir1.2-gtk-3.0, policykit-1 | polkitd, systemd
+Filename: ./pimersus-wordlock_0.9.0_amd64.deb
+Size: 31328
+MD5sum: b2701f7f12f7ac5ac9d543b7661ab59e
+SHA1: b4e5c43290b8459a85d393a4968c7024f9fcf7b5
+SHA256: effa29ee3a9714f90f4be1cf14908f55ebe9d676e5148bce77e84d723ce60299
+Section: admin
+Priority: optional
+Description: Autorizacion por operacion con cuatro palabras (Argon2id)
+ Pimersus WordLock sustituye la elevacion general mediante sudo, pkexec,
+ run0 y su por una lista explicita de operaciones autorizadas mediante una
+ frase de cuatro palabras verificada con Argon2id y GUI GTK3 con respaldo en VT.
+
