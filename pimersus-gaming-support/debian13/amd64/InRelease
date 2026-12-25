@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Pimersus
+Label: Pimersus Gaming Support Repository
+Suite: stable
+Version: 1.0.4-1
+Architectures: amd64
+Components: main
+Description: Pimersus Gaming Support packages for Debian
+Date: Fri, 25 Dec 2026 10:44:20 +0000
+MD5Sum:
+ e8750ede7796668d911bc5db9497f0d2              952 Packages
+ 492801246a4714a230e0d1fd1a381df0              607 Packages.gz
+ efe99dfac95a8d24eae524ff322fa828               38 Release
+SHA1:
+ 31bc47fa876e8d14e92bcf5dd52b77a82d7b502d              952 Packages
+ bc11a30b8025613daf737217600ffe5c404183db              607 Packages.gz
+ ed60379cdbf72bdb0ea2123a7abcea391b914f0d               38 Release
+SHA256:
+ 0e88bd93a27197964ce0c111a34df78ecbd95b373395d61bca13bcc9460403eb              952 Packages
+ c2bdb89276d1a2781b7f3cd7e2cab11293ed92ebd6dbe8ad8cbd949bf0bc9757              607 Packages.gz
+ 78a6dd630d1bd3d88ef27e5be1962bd76fd9fe7dea42d2e5ca0621249f31d93e               38 Release
+SHA512:
+ 71c1515634f74debc2178768b244326c5ba5903ab549be165d2d891c0a76850dae0de2f6632c98642e2446720e70c99ebe50f85a8df3883640e1189b52921c8d              952 Packages
+ c168a2ee66f2be1f9824343b4126f9013ee122473cdc717b452642eee9b94c9f77ad42a5b9ff4dbcaea75d464816c01a40d99823157d9669849dea66842dc225              607 Packages.gz
+ 97630b24a4dcbb9fd351db0a4ba616deaa8621a42d68ddaad3bd58e64a794ee140199a8bd8e5c46594ec2dec07fa81ffd097078651177bb4739e9a7dd174d1a7               38 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEVlX5gf0yjdmSsjMX4uH2UsDfWyEFAmsuSScACgkQ4uH2UsDf
+WyFWIg/9E40cstrd1OB3M1b8nSeE0GJxlCUYtzFjiXoHyJ5fNkLuO3wRv97JVxWP
+Jci74we+Winp0SARAQGgdqZXUeQUr1tDDLX+FIeCc1tBQ9ukGrsBW3LoYbv+9y0Z
+qSSvyrXmxpKvWInHMc/7Kq02kfv4xpPr4RH+TAJyJ3btM9TNGNgeSLgIKXKOkxh9
+5F/kqs6kKl9OecHdRNFKa1MXEcgY2vKsQnevzVkP6w2u8ArBEERAekR3fR0/B9n5
+7AKfbqdEYxW0WTS81//5wVxBzKEHoqyPuApgHnug9Kb+t/uoeRphdUC4F32UQPg7
+u4QN8ejRltIWY4vRGOQ8nWEgqkUHyXMALaVu+AM2fOaN+meIEU+qD14k2Rw/bjr2
+4fmYaBSqYECfss/JrGtYBPXsqAo9RrUggp8Qc1leupsT2CtZUXbxYEbTssA4hHOx
+km/gyl0fWyXKsctxLX2d3wAx9R6h3yCPvzsNRgM3zSMHeuKAGg5Ne92/2XPSC8ao
+h0zRe0edznTMJF1MhnxJrdRZ7bEHAtKcnTso6EYu07y9fZ9QaWnsqLbSYovWktlv
+8Q8O2MRg5BIN9bwdNeuxgllngHgkdVwSlQ0wJs10TUMnl5MeTPfp+44biVpHsPcj
+ghgSmp8Aah9Bigz9uATGmhHyEVNn/6jPxdz9ysvFCt9cm3/kRhc=
+=7UU5
+-----END PGP SIGNATURE-----

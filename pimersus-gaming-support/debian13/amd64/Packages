@@ -1,0 +1,21 @@
+Package: pimersus-gaming-support
+Version: 1.0.4-1
+Architecture: all
+Maintainer: PimersusOS Maintainers <maintainers@pimersus.org>
+Installed-Size: 146
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, pciutils, pkexec | policykit-1, apt, dpkg (>= 1.21), xdg-utils
+Recommends: mesa-utils, mokutil
+Filename: ./pimersus-gaming-support_1.0.4-1_all.deb
+Size: 34860
+MD5sum: f4473c561bc1f1f6150fe28d2bdaffcc
+SHA1: 1662871cbd776e26504eb7aab70fd0d35d10bc54
+SHA256: 10a025ae907dde035ad8bb4b6e582728958996b3454eb62ce4c5990c45dc03ee
+Section: utils
+Priority: optional
+Homepage: https://pimersus.org
+Description: Optional gaming compatibility installer for PimersusOS (Debian 13)
+ Graphical GTK3 installer for PimersusOS on XFCE that detects CPU/GPU
+ hardware, active graphics drivers, Vulkan support, and Debian 13 APT
+ repositories before installing optional gaming profiles (Steam, Vulkan,
+ Mesa, Wine/Winetricks, GameMode, and conditional NVIDIA drivers).
+
